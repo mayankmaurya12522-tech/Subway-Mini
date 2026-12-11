@@ -1,0 +1,6 @@
+{
+  "name": "Railpulse: Skyline Run",
+  "description": "A 3D endless runner through a futuristic elevated city railway with 3-lane dodging, jumping, sliding, golden coins, and responsive desktop and mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
